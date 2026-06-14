@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İrem & Caner | Düğün</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-album-folder="irem-caner/dugun" data-gallery-tag="irem-caner-dugun" data-album-name="Düğün">
+  <div class="page-monogram" aria-hidden="true">
+    <span>İ</span>
+    <span>&amp;</span>
+    <span>C</span>
+  </div>
+  <div class="page-shell">
+    <main class="inner-page">
+      <div class="hero__gradient hero__gradient--left"></div>
+      <div class="hero__gradient hero__gradient--right"></div>
+      <div class="hero__monogram hero__monogram--inner" aria-hidden="true">
+        <span>İ</span>
+        <span>&amp;</span>
+        <span>C</span>
+      </div>
+      <a class="top-link" href="dugun.html">Albüm</a>
+
+      <section class="inner-page__hero">
+        <h1>Düğün</h1>
+        <p class="hero__subline">Dijital Albüm</p>
+        <div class="hero__divider"></div>
+        <p class="hero__lead">
+          Düğünde yakaladığınız en güzel fotoğraf ve videoları buradan bizimle paylaşabilirsiniz.
+        </p>
+        <div class="hero__actions">
+          <a class="hero__button hero__button--ghost" href="#gallery-card">Fotoğraflar</a>
+          <a class="hero__button hero__button--solid" href="#upload-card">Fotoğraf Yükle</a>
+        </div>
+      </section>
+
+      <section class="upload-card" id="upload-card">
+        <div class="upload-card__header">
+          <p class="section-kicker">Düğün Albümü</p>
+          <h2>Fotoğraf ve videolarınızı buradan yükleyin.</h2>
+        </div>
+
+        <form id="upload-form" class="upload-form">
+          <div class="field-grid">
+            <label class="field">
+              <span>Adınız</span>
+              <input type="text" id="guest-name" name="guestName" placeholder="Örnek: Elif ve Mert">
+            </label>
+
+            <label class="field">
+              <span>Mesajınız</span>
+              <input type="text" id="guest-note" name="guestNote" placeholder="Örnek: Harika bir geceydi">
+            </label>
+          </div>
+
+          <label class="dropzone" id="dropzone" for="file-input">
+            <input id="file-input" name="files" type="file" accept="image/*,video/*" multiple hidden>
+            <div class="dropzone__icon" aria-hidden="true">+</div>
+            <div>
+              <p class="dropzone__title">Dosyaları sürükleyip bırakın</p>
+              <p class="dropzone__subtitle">veya seçmek için buraya dokunun</p>
+            </div>
+          </label>
+
+          <div id="file-list" class="file-list" aria-live="polite"></div>
+
+          <div class="status-panel">
+            <div class="status-panel__copy">
+              <strong id="status-title">Yüklemeye hazır</strong>
+              <p id="status-text">
+                Seçtiğiniz dosyalar doğrudan site içindeki düğün albümüne kaydedilir.
+              </p>
+            </div>
+            <button type="submit" class="submit-button" id="submit-button">Yüklemeyi Başlat</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="gallery-card" id="gallery-card">
+        <div class="gallery-card__intro">
+          <p class="section-kicker">Fotoğraflar</p>
+        </div>
+        <p class="upload-card__hint" id="gallery-status"></p>
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "irem-caner-dugun-albumu",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "check": "node --check netlify/functions/upload.js && node --check netlify/functions/gallery.js && node --check netlify/functions/media.js"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.2.0"
+  }
+}
